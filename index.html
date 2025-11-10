@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inscrição - Conferência</title>
+
+  <!-- Fonte e Tailwind -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #1e3a8a, #0f172a);
+      color: #1e293b;
+    }
+    .card {
+      background: white;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      border-radius: 1rem;
+    }
+    .btn-primary {
+      background-color: #1e3a8a;
+    }
+    .btn-primary:hover {
+      background-color: #0f172a;
+    }
+    .highlight {
+      color: #d4a017;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen flex items-center justify-center p-6">
+  <div class="card p-8 w-full max-w-md">
+    <div class="text-center mb-6">
+      <h1 class="text-3xl font-bold text-gray-900 mb-2">Conferência Pedras Vivas</h1>
+      <p class="text-gray-600 italic">“...para que todos sejam um.” — João 17:21</p>
+    </div>
+
+    <p class="text-gray-700 text-sm mb-6 text-center">
+      Preencha o formulário abaixo para se inscrever.  
+      Após o envio, efetue o pagamento via <span class="highlight font-semibold">MBWay</span> para o número  
+      <span class="font-semibold">912&nbsp;345&nbsp;678</span>  
+      (valor: <strong>10€</strong>).  
+      Envie o comprovativo junto ao formulário.
+    </p>
+
+    <form action="https://formspree.io/f/meovqorl" method="POST" enctype="multipart/form-data" class="space-y-5">
+      <div>
+        <label class="block font-semibold mb-1 text-gray-800">Nome completo *</label>
+        <input type="text" name="nome" required
+               class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-600">
+      </div>
+
+      <div>
+        <label class="block font-semibold mb-1 text-gray-800">Email *</label>
+        <input type="email" name="email" required
+               class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-600">
+      </div>
+
+      <div>
+        <label class="block font-semibold mb-1 text-gray-800">Igreja (opcional)</label>
+        <input type="text" name="igreja"
+               class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-600">
+      </div>
+
+      <div>
+        <label class="block font-semibold mb-1 text-gray-800">Observações</label>
+        <textarea name="observacoes" rows="3"
+                  class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea>
+      </div>
+
+      <div>
+        <label class="block font-semibold mb-1 text-gray-800">Comprovativo de pagamento *</label>
+        <input type="file" name="comprovativo" accept="image/*,.pdf" required
+               class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-600">
+      </div>
+
+      <button type="submit"
+              class="w-full btn-primary text-white font-semibold py-2 rounded-lg hover:scale-[1.02] transition-transform">
+        Enviar inscrição
+      </button>
+    </form>
+
+    <p class="text-xs text-gray-500 mt-6 text-center">
+      Após a validação do comprovativo, enviaremos a confirmação da sua inscrição por email.
+    </p>
+  </div>
+</body>
+</html>
